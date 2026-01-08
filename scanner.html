@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Generate QR</title>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+</head>
+<body>
+
+<h2>Scan this QR</h2>
+<div id="qrcode"></div>
+
+<script>
+  // CHANGE PORT IF NEEDED
+  const url = "http://localhost:5500/index.html";
+
+  new QRCode(document.getElementById("qrcode"), {
+    text: url,
+    width: 200,
+    height: 200
+  });
+</script>
+
+</body>
+</html>
